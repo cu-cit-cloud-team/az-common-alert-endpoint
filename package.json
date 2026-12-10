@@ -43,7 +43,7 @@
     "cross-env": "10.1.0",
     "cz-git": "1.14.1",
     "oxfmt": "0.81.0",
-    "oxlint": "1.96.0"
+    "oxlint": "1.97.0"
   },
   "overrides": {
     "brace-expansion": "^5.0.12",
