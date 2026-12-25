@@ -42,7 +42,7 @@
     "conventional-changelog-conventionalcommits": "10.4.3",
     "cross-env": "10.1.0",
     "cz-git": "1.14.1",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.99.0"
   },
   "overrides": {
